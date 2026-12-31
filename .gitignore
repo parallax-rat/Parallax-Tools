@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+*.zip
+*.blend
+*.blend[0-9]*
+*.glb
+*.gltf
+*.fbx
+*.bvh
+project.txt
+backups/
+.env
+.env.*
+.godot/
+build/
